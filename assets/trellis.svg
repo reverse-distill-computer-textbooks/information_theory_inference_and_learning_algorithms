@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 230" role="img" aria-labelledby="title desc">
+<title id="title">Messages on a chain</title><desc id="desc">Three hidden states connected in time order, each with a child observation. A forward message points right and a backward message points left.</desc>
+<defs><marker id="a" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3" viewBox="0 0 7 6"><path d="M0 0L7 3L0 6z" fill="#263754"/></marker></defs>
+<rect width="620" height="230" rx="15" fill="#f0f6fc"/>
+<g fill="white" stroke="#263754" stroke-width="2"><circle cx="104" cy="99" r="24"/><circle cx="310" cy="99" r="24"/><circle cx="516" cy="99" r="24"/><circle cx="104" cy="173" r="22"/><circle cx="310" cy="173" r="22"/><circle cx="516" cy="173" r="22"/></g>
+<g stroke="#263754" stroke-width="2" marker-end="url(#a)"><path d="M129 99H284"/><path d="M335 99H490"/><path d="M104 124V149"/><path d="M310 124V149"/><path d="M516 124V149"/><path d="M129 42H246"/><path d="M490 42H373"/></g>
+<g fill="#263754" font-size="16" text-anchor="middle" font-family="sans-serif"><text x="104" y="104">X₁</text><text x="310" y="104">X₂</text><text x="516" y="104">X₃</text><text x="104" y="178">Y₁</text><text x="310" y="178">Y₂</text><text x="516" y="178">Y₃</text><text x="187" y="31">forward</text><text x="433" y="31">backward</text></g>
+</svg>

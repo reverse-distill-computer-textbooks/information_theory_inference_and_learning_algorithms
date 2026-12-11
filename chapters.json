@@ -1,0 +1,272 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Why information theory starts with noise",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Probability, entropy, and reasoning from evidence",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · More ways to reason from uncertain evidence",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Compression and the Source Coding Theorem",
+    "part": "I · Data compression"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Codes for Individual Symbols",
+    "part": "I · Data compression"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Coding Sequences as Streams",
+    "part": "I · Data compression"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Codes for Positive Integers",
+    "part": "I · Data compression"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Correlated Random Variables",
+    "part": "II · Noisy-channel coding"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Sending information through noise",
+    "part": "II · Noisy-channel coding"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · The proof of reliable noisy-channel coding",
+    "part": "II · Noisy-channel coding"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Coding on physical channels",
+    "part": "II · Noisy-channel coding"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Hashing for efficient retrieval",
+    "part": "III · Further information theory"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Binary codes: from separation to error probability",
+    "part": "III · Further information theory"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Why strong linear codes can exist",
+    "part": "III · Further information theory"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · Solved practice on information theory",
+    "part": "III · Further information theory"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16 · Messages on graphs",
+    "part": "III · Further information theory"
+  },
+  {
+    "file": "chapters/17.md",
+    "title": "17 · Rates under noiseless constraints",
+    "part": "III · Further information theory"
+  },
+  {
+    "file": "chapters/18.md",
+    "title": "18 · Crossword constraints and paper-puzzle evidence",
+    "part": "III · Further information theory"
+  },
+  {
+    "file": "chapters/19.md",
+    "title": "19 · Information in abstract population models",
+    "part": "III · Further information theory"
+  },
+  {
+    "file": "chapters/20.md",
+    "title": "20 · Clustering as an inference task",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/21.md",
+    "title": "21 · Exact inference by enumerating possibilities",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/22.md",
+    "title": "22 · Likelihood and mixture fitting",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/23.md",
+    "title": "23 · Distributions suited to different domains",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/24.md",
+    "title": "24 · Exact marginalization by integration",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/25.md",
+    "title": "25 · Exact marginalization along trellises",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/26.md",
+    "title": "26 · Exact graphical marginalization",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/27.md",
+    "title": "27 · Gaussian approximation near a mode",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/28.md",
+    "title": "28 · Model evidence and the cost of flexibility",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/29.md",
+    "title": "29 · Sampling, weighting, and Markov transitions",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/30.md",
+    "title": "30 · Get more useful movement from a Monte Carlo run",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/31.md",
+    "title": "31 · Simulate and sum Ising spin systems",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/32.md",
+    "title": "32 · Exact Simulation from a Target Distribution",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/33.md",
+    "title": "33 · Variational Approximations",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/34.md",
+    "title": "34 · Independent Components and Latent Variables",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/35.md",
+    "title": "35 · Three Problems in Statistical Inference",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/36.md",
+    "title": "36 · Decisions Under Uncertainty",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/37.md",
+    "title": "37 · Bayesian Inference and Repeated-Sampling Guarantees",
+    "part": "IV · Probability and inference"
+  },
+  {
+    "file": "chapters/38.md",
+    "title": "38 · Neural networks and memory",
+    "part": "V · Neural learning"
+  },
+  {
+    "file": "chapters/39.md",
+    "title": "39 · Classification with one neuron",
+    "part": "V · Neural learning"
+  },
+  {
+    "file": "chapters/40.md",
+    "title": "40 · How many labelings can a neuron represent?",
+    "part": "V · Neural learning"
+  },
+  {
+    "file": "chapters/41.md",
+    "title": "41 · Bayesian learning for a neuron",
+    "part": "V · Neural learning"
+  },
+  {
+    "file": "chapters/42.md",
+    "title": "42 · Recurrent associative memory",
+    "part": "V · Neural learning"
+  },
+  {
+    "file": "chapters/43.md",
+    "title": "43 · Stochastic energy-based networks",
+    "part": "V · Neural learning"
+  },
+  {
+    "file": "chapters/44.md",
+    "title": "44 · Learning with multilayer predictors",
+    "part": "V · Neural learning"
+  },
+  {
+    "file": "chapters/45.md",
+    "title": "45 · Gaussian-process models for functions",
+    "part": "V · Neural learning"
+  },
+  {
+    "file": "chapters/46.md",
+    "title": "46 · Undoing blur as an inverse problem",
+    "part": "V · Neural learning"
+  },
+  {
+    "file": "chapters/47.md",
+    "title": "47 · Sparse parity checks and iterative decoding",
+    "part": "VI · Sparse-graph codes"
+  },
+  {
+    "file": "chapters/48.md",
+    "title": "48 · Convolutional and turbo coding",
+    "part": "VI · Sparse-graph codes"
+  },
+  {
+    "file": "chapters/49.md",
+    "title": "49 · Repeat–accumulate coding",
+    "part": "VI · Sparse-graph codes"
+  },
+  {
+    "file": "chapters/50.md",
+    "title": "50 · Digital fountains and repair packets",
+    "part": "VI · Sparse-graph codes"
+  },
+  {
+    "file": "chapters/appendix-a.md",
+    "title": "Appendix A · Reading the notation",
+    "part": "VII · Reference tools"
+  },
+  {
+    "file": "chapters/appendix-b.md",
+    "title": "Appendix B · Statistical physics for inference",
+    "part": "VII · Reference tools"
+  },
+  {
+    "file": "chapters/appendix-c.md",
+    "title": "Appendix C · Mathematical tools and numerical scales",
+    "part": "VII · Reference tools"
+  }
+]
