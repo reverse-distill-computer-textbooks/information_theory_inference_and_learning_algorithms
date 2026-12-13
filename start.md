@@ -10,7 +10,7 @@ A decoder, a compressor, and a statistical learner ask different questions of a 
 - **38–46:** Compare a training objective, a class of functions, and a probabilistic account of uncertainty. They are different parts of a model.
 - **47–50:** See how a sparse structure changes the cost of decoding. “Few constraints per symbol” does not mean “any received subset is sufficient.”
 
-These are original examples and checkpoints keyed to the 2003 first printing, not replacements for the author’s exercises. Prefer a small analytic test before trusting a numeric implementation. The two labs use the same pattern: write an oracle for a tiny case, then run the better-scaling algorithm on it.
+Each chapter teaches its material on its own: definitions, derivations, worked examples, exam traps, a cheat sheet and practice problems with full solutions. The examples and checkpoints are original and keyed to the 2003 first printing; they do not reproduce or solve the author’s exercises. Prefer a small analytic test before trusting a numeric implementation. The two labs use the same pattern: write an oracle for a tiny case, then run the better-scaling algorithm on it.
 
 ## Lab: exact marginals
 
